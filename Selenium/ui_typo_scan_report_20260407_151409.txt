@@ -1,0 +1,174 @@
+UI Typo Scan Report
+Generated at: 20260407_151409
+Pages scanned: 9
+Successful page scans: 9
+Typo count: 48
+Unique suspicious words: 38
+
+Page: Dashboard
+URL: http://127.0.0.1:8000/
+Texts scanned: 155
+Scan success: True
+Page typo count: 27
+Likely typos:
+- amd -> suggestion: and (count: 1)
+  context: System Unit - AMD Ryzen 7
+- apc -> suggestion: pc (count: 1)
+  context: APC 1000VA AVR
+- asus -> suggestion: ass (count: 1)
+  context: ASUS WiFi 6 Router
+- avr -> suggestion: air (count: 2)
+  context: APC 1000VA AVR
+  context: CyberPower 1500VA AVR
+- cd-cpu (count: 1)
+  context: CD-CPU-003 · Construction
+- cd-lap (count: 1)
+  context: CD-LAP-003 · Regix
+- cyberpower (count: 1)
+  context: CyberPower 1500VA AVR
+- ecotank (count: 1)
+  context: Epson EcoTank Printer
+- gsm -> suggestion: gym (count: 1)
+  context: A4 Copy Paper 80gsm
+- laserjet (count: 1)
+  context: HP LaserJet Printer
+- lenovo (count: 1)
+  context: Lenovo ThinkPad Laptop
+- logitech (count: 2)
+  context: Logitech Wireless Mouse
+  context: Logitech Mechanical Keyboard
+- md-cel (count: 1)
+  context: MD-CEL-003 · Regix
+- ne-rtr (count: 1)
+  context: NE-RTR-003 · Admin
+- om-prt (count: 1)
+  context: OM-PRT-003 · HR
+- os-ink (count: 1)
+  context: OS-INK-002 · Regix
+- paolo -> suggestion: polo (count: 1)
+  context: Paolo · IT
+- pd-avr (count: 1)
+  context: PD-AVR-002 · Finance
+- pr-kbd (count: 1)
+  context: PR-KBD-002 · IT
+- pr-mou (count: 1)
+  context: PR-MOU-002 · IT
+- razer -> suggestion: racer (count: 1)
+  context: Razer Gaming Mouse
+- regix -> suggestion: remix (count: 3)
+  context: CD-LAP-003 · Regix
+  context: MD-CEL-003 · Regix
+  context: OS-INK-002 · Regix
+- rgb -> suggestion: rob (count: 1)
+  context: Corsair RGB Keyboard
+- stock-in (count: 1)
+  context: Total Stock-In
+- stock-out (count: 1)
+  context: Total Stock-Out
+- thinkpad (count: 1)
+  context: Lenovo ThinkPad Laptop
+- tp-link (count: 1)
+  context: TP-Link Router AC1750
+
+Page: Inventory
+URL: http://127.0.0.1:8000/inventory
+Texts scanned: 60
+Scan success: True
+Page typo count: 1
+Likely typos:
+- database-backed (count: 1)
+  context: Database-backed stock in records
+
+Page: Archive
+URL: http://127.0.0.1:8000/archive
+Texts scanned: 43
+Scan success: True
+Page typo count: 0
+Likely typos: none
+
+Page: History
+URL: http://127.0.0.1:8000/history
+Texts scanned: 57
+Scan success: True
+Page typo count: 0
+Likely typos: none
+
+Page: Reports
+URL: http://127.0.0.1:8000/reports
+Texts scanned: 143
+Scan success: True
+Page typo count: 12
+Likely typos:
+- asus -> suggestion: ass (count: 1)
+  context: ASUS WiFi 6 Router
+- bautista -> suggestion: batista (count: 1)
+  context: Carlos Bautista
+- ecotank (count: 1)
+  context: Epson EcoTank Printer
+- gsm -> suggestion: gym (count: 1)
+  context: A4 Copy Paper 80gsm
+- left-click (count: 1)
+  context: Left-click button broken after 2 months of use
+- lenovo (count: 1)
+  context: Lenovo ThinkPad Laptop
+- logitech (count: 1)
+  context: Logitech Wireless Mouse
+- paolo -> suggestion: polo (count: 1)
+  context: Paolo Mendoza
+- razer -> suggestion: racer (count: 1)
+  context: Razer Gaming Mouse
+- real-time (count: 1)
+  context: Reports are automatically generated from real-time alerts sent to Notifications. Track defective/damaged items, overdue borrowed items, missing/misplaced items, stock shortages, and overstocking issues.
+- rgb -> suggestion: rob (count: 1)
+  context: Corsair RGB Keyboard
+- thinkpad (count: 1)
+  context: Lenovo ThinkPad Laptop
+
+Page: Requests
+URL: http://127.0.0.1:8000/requests
+Texts scanned: 60
+Scan success: True
+Page typo count: 2
+Likely typos:
+- blade-rendered (count: 1)
+  context: This is now a Blade-rendered frontend preview. Submit, download, and approval actions are intentionally not wired yet.
+- frontend -> suggestion: fronted (count: 1)
+  context: This is now a Blade-rendered frontend preview. Submit, download, and approval actions are intentionally not wired yet.
+
+Page: Analytics
+URL: http://127.0.0.1:8000/analytics
+Texts scanned: 89
+Scan success: True
+Page typo count: 1
+Likely typos:
+- stock-out (count: 1)
+  context: 89 stock-out requests
+
+Page: User Management
+URL: http://127.0.0.1:8000/users
+Texts scanned: 44
+Scan success: True
+Page typo count: 0
+Likely typos: none
+
+Page: Settings
+URL: http://127.0.0.1:8000/settings
+Texts scanned: 59
+Scan success: True
+Page typo count: 5
+Likely typos:
+- jpg -> suggestion: mpg (count: 1)
+  context: PNG, JPG, WEBP, or SVG up to 5 MB. The logo is automatically resized for the system layout.
+- png -> suggestion: eng (count: 1)
+  context: PNG, JPG, WEBP, or SVG up to 5 MB. The logo is automatically resized for the system layout.
+- svg -> suggestion: avg (count: 1)
+  context: PNG, JPG, WEBP, or SVG up to 5 MB. The logo is automatically resized for the system layout.
+- webp -> suggestion: web (count: 1)
+  context: PNG, JPG, WEBP, or SVG up to 5 MB. The logo is automatically resized for the system layout.
+- yyyy-mm-dd (count: 2)
+  context: YYYY-MM-DD
+  context: YYYY-MM-DD
+
+Suggestion:
+- Review the flagged words manually before changing UI text.
+- Add valid app-specific words into CUSTOM_ALLOWLIST to reduce false positives next run.
